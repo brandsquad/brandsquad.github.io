@@ -1,6 +1,6 @@
 # brandsquad.github.io
 
-Next.js App Router proof of concept built as a static export (`output: "export"`) and deployed to GitHub Pages via GitHub Actions.
+Generative themed circle-grid canvas built with Next.js (`output: "export"`) and deployed to GitHub Pages via GitHub Actions.
 
 ## Local development
 
